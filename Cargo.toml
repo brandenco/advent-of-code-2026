@@ -5,4 +5,4 @@ edition = "2024"
 
 [[bin]]
 name = "day2"
-path = "day2/main.rs"
+path = "day2_rust/main.rs"
